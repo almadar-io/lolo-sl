@@ -1159,6 +1159,7 @@
     "str/upper": "niz/velikeCrke",
     "str/uri-component-valid": "niz/jeVeljavenKomponentaNaslova",
     "tar/entries": "tar/vnosi",
+    "locale/set": "jezik/nastavi",
     "theme/clear": "tema/pocisti",
     "theme/set": "tema/nastavi",
     "time/add": "cas/dodaj",
