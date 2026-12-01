@@ -1168,6 +1168,7 @@
     "time/duration": "cas/trajanje",
     "time/endOf": "cas/konecOd",
     "time/format": "cas/zapis",
+    "time/format-locale": "cas/zapis-krajevni",
     "time/hour": "cas/ura",
     "time/isAfter": "cas/jePo",
     "time/isBefore": "cas/jePred",
