@@ -936,6 +936,7 @@
     "object/clone": "objekt/kloniraj",
     "object/deepClone": "objekt/globokoKloniraj",
     "object/deepMerge": "objekt/globokoZlij",
+    "object/diff": "objekt/razlika",
     "object/entries": "objekt/vnosi",
     "object/equals": "objekt/enako",
     "object/filter": "objekt/filtriraj",
