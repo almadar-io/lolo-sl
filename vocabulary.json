@@ -152,7 +152,8 @@
     "ensures": "jamci",
     "index": "indeksiraj",
     "derived": "izpeljano",
-    "display": "prikaz"
+    "display": "prikaz",
+    "onDelete": "obIzbrisi"
   },
   "sigils": {
     "entity": "entiteta",
