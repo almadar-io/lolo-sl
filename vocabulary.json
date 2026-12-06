@@ -491,6 +491,7 @@
     "radii": "polmeri",
     "read": "beri",
     "read_policy": "beri_politika",
+    "read_public": "beri_javno",
     "read_server": "beri_strežnik",
     "reconnect": "ponovnaPovezava",
     "ref": "sklic",
