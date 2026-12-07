@@ -1108,6 +1108,7 @@
     "quote": "citat",
     "random-bytes": "nakljucni-bajti",
     "render-ui": "izrisi-vmesnik",
+    "row/fits": "vrstica/se-prilega",
     "row/matches": "vrstica/ustreza",
     "rsa-pss/sign": "rsa-pss/podpisi",
     "rsa-pss/verify": "rsa-pss/preveri",
