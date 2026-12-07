@@ -7,7 +7,7 @@
 [![CI](https://github.com/almadar-io/lolo-sl/actions/workflows/ci.yml/badge.svg)](https://github.com/almadar-io/lolo-sl/actions/workflows/ci.yml)
 [![Publish](https://github.com/almadar-io/lolo-sl/actions/workflows/publish.yml/badge.svg)](https://github.com/almadar-io/lolo-sl/actions/workflows/publish.yml)
 [![npm](https://img.shields.io/npm/v/@almadar/lolo-sl)](https://www.npmjs.com/package/@almadar/lolo-sl)
-[![license](https://img.shields.io/badge/license-BSL--1.1-blue)](./LICENSE)
+[![License: FSL-1.1-ALv2](https://img.shields.io/badge/license-FSL--1.1--ALv2-blue)](./LICENSE)
 
 </div>
 
@@ -67,4 +67,4 @@ Coverage against English (missing words, collisions, operator parity) is checked
 
 ## License
 
-Business Source License 1.1 (see [LICENSE](./LICENSE)). Converts to Apache 2.0 on 2030-02-01.
+[Functional Source License 1.1, Apache 2.0 future license](./LICENSE) (FSL-1.1-ALv2): free for any use except a competing product or service; each release becomes Apache 2.0 two years after it ships.
