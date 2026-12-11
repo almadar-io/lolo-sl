@@ -628,6 +628,7 @@
     "places": "mesta",
     "protocols": "protokoli",
     "serverListens": "poslusanjaStreznika",
+    "serverInputs": "vhodiStreznika",
     "listen": "poslusanje",
     "record": "zapis",
     "typeContractVersion": "razlicicaPogodbeTipov",
