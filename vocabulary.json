@@ -381,6 +381,7 @@
     "foreignKey": "tujiKljuc",
     "formPattern": "vzorecObrazca",
     "formatLocale": "jezikOblikovanja",
+    "currency": "valuta",
     "forwardedFrom": "posredovanoOd",
     "from": "iz",
     "fs": "datoteke",
