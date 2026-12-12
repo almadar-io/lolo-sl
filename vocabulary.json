@@ -1136,6 +1136,7 @@
     "signal/frames": "signal/okvirji",
     "set": "nastavi",
     "spawn": "ustvari",
+    "store/sample": "shramba/vzorec",
     "str/camelCase": "niz/kameljaPisava",
     "str/capitalize": "niz/velikaZacetnica",
     "str/collate": "niz/primerjajZRazvrstitvijo",
