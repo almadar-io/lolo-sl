@@ -627,6 +627,7 @@
     "protocols": "protokoli",
     "serverListens": "poslusanjaStreznika",
     "serverInputs": "vhodiStreznika",
+    "projection": "projekcija",
     "listen": "poslusanje",
     "record": "zapis",
     "typeContractVersion": "razlicicaPogodbeTipov",
