@@ -115,6 +115,7 @@
     "self": "sam",
     "background": "ozadno",
     "visible": "vidno",
+    "hot": "vroce",
     "store": "shramba"
   },
   "categories": {},
