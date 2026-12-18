@@ -880,6 +880,7 @@
     "kernel/apply": "jedro/uporabi",
     "kernel/frame": "jedro/okvir",
     "kernel/guards": "jedro/varovala",
+    "kernel/index": "jedro/kazalo",
     "kernel/stamp": "jedro/zig",
     "kernel/step": "jedro/korak",
     "kernel/submit": "jedro/predloži",
