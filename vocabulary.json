@@ -118,7 +118,6 @@
     "self": "sam",
     "background": "ozadno",
     "visible": "vidno",
-    "hot": "vroce",
     "store": "shramba"
   },
   "categories": {},
@@ -437,7 +436,6 @@
     "label": "oznaka",
     "lazy": "odlozeno",
     "lazyPages": "odlozeneStrani",
-    "hot": "vroce",
     "themeDefinitions": "definicijeTem",
     "ledger": "knjiga",
     "linkedEntity": "povezanaEntiteta",
