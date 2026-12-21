@@ -446,6 +446,8 @@
     "pagePaths": "potiStrani",
     "roleFields": "poljaVlog",
     "traitRefs": "sklicZnacilnosti",
+    "eventIdRenames": "preimenovanjaIdDogodkov",
+    "eventNames": "imenaDogodkov",
     "listPattern": "vzorecSeznama",
     "listened": "poslusano",
     "listens": "poslusa",
