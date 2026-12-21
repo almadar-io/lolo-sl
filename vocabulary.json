@@ -448,6 +448,7 @@
     "traitRefs": "sklicZnacilnosti",
     "eventIdRenames": "preimenovanjaIdDogodkov",
     "eventNames": "imenaDogodkov",
+    "bake": "zapeci",
     "eventScope": "obsegDogodkov",
     "listenSources": "viriPoslusanja",
     "traitSubs": "zamenjaveZnacilnosti",
