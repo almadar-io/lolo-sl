@@ -646,6 +646,8 @@
     "additionalProperties": "dodatneLastnosti",
     "after": "po",
     "backgroundTicks": "utripiOzadja",
+    "embeds": "vgradnje",
+    "browserStores": "shrambeBrskalnika",
     "dispatchFacts": "dejstvaRazposiljanja",
     "dispatchMode": "nacinRazposiljanja",
     "droppedListens": "opusceniPoslusa",
