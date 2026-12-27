@@ -7,7 +7,7 @@
 [![CI](https://github.com/almadar-io/lolo-sl/actions/workflows/ci.yml/badge.svg)](https://github.com/almadar-io/lolo-sl/actions/workflows/ci.yml)
 [![Publish](https://github.com/almadar-io/lolo-sl/actions/workflows/publish.yml/badge.svg)](https://github.com/almadar-io/lolo-sl/actions/workflows/publish.yml)
 [![npm](https://img.shields.io/npm/v/@almadar/lolo-sl)](https://www.npmjs.com/package/@almadar/lolo-sl)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue)](./LICENSE)
 
 </div>
 
@@ -67,4 +67,4 @@ Coverage against English (missing words, collisions, operator parity) is checked
 
 ## License
 
-[MIT](./LICENSE).
+[Apache 2.0](./LICENSE).
